@@ -1,0 +1,6 @@
+print("Cual es el area del rectangulo?")
+print("Ingrese el valor del lado A")
+ladoA = input(">")
+print("Ingrese el valor del lado B")
+LadoB = input(">")     
+print("El area del rectangulo es de " +str(float(ladoA)*float(LadoB)))

@@ -1,0 +1,5 @@
+print("cual es tu nombre? ")
+nombre = input(">")
+print(nombre.upper() + "!!!")
+print(nombre.lower() + "!!!")
+print("Tu nombre tiene " + str(len(nombre)) + " caracteres")

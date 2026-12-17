@@ -1,0 +1,5 @@
+print("Cual es tu nombre?")
+nombre = input()
+print("Cual es tu ciudad?")
+ciudad = input()
+print('Hola!!!' + nombre + ' de ' + ciudad + '!  ')
